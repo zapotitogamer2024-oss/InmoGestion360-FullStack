@@ -1,0 +1,91 @@
+{
+  "executedAt": "2026-12-01T04:32:22.665Z",
+  "passed": 21,
+  "failed": 0,
+  "results": [
+    {
+      "name": "Ocho series de gráficos con datos PostgreSQL",
+      "ok": true
+    },
+    {
+      "name": "Reporte funcional: contratos",
+      "ok": true
+    },
+    {
+      "name": "Reporte funcional: vencimientos",
+      "ok": true
+    },
+    {
+      "name": "Reporte funcional: ingresos",
+      "ok": true
+    },
+    {
+      "name": "Reporte funcional: pendientes",
+      "ok": true
+    },
+    {
+      "name": "Reporte funcional: vencidos",
+      "ok": true
+    },
+    {
+      "name": "Reporte funcional: historial",
+      "ok": true
+    },
+    {
+      "name": "Reporte funcional: estado_cuenta",
+      "ok": true
+    },
+    {
+      "name": "Reporte funcional: garantias",
+      "ok": true
+    },
+    {
+      "name": "Reporte funcional: oficinas",
+      "ok": true
+    },
+    {
+      "name": "Reporte funcional: inmuebles",
+      "ok": true
+    },
+    {
+      "name": "Reporte funcional: visitas",
+      "ok": true
+    },
+    {
+      "name": "Reporte funcional: ocupacion",
+      "ok": true
+    },
+    {
+      "name": "Reportes filtran ciudad y arrendatario",
+      "ok": true
+    },
+    {
+      "name": "Ocupación respeta el período y orden solicitados",
+      "ok": true
+    },
+    {
+      "name": "Excel conserva los importes como celdas numéricas",
+      "ok": true
+    },
+    {
+      "name": "Búsqueda y sort parametrizados",
+      "ok": true
+    },
+    {
+      "name": "Agente sin historial de pagos por rutas indirectas",
+      "ok": true
+    },
+    {
+      "name": "Arrendatario no accede a reportes ni dashboard administrativos",
+      "ok": true
+    },
+    {
+      "name": "CORS admite frontend y no otro origen",
+      "ok": true
+    },
+    {
+      "name": "Swagger y OpenAPI disponibles",
+      "ok": true
+    }
+  ]
+}

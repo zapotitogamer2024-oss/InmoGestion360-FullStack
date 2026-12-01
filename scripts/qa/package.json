@@ -1,0 +1,10 @@
+{
+  "name": "inmogestion360-verification-tools",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Herramientas de verificación; no modifican dependencias de Angular ni NestJS.",
+  "dependencies": {
+    "newman": "6.2.3",
+    "playwright": "1.65.1"
+  }
+}

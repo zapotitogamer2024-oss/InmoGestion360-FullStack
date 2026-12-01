@@ -1,0 +1,1045 @@
+{
+  "executed_at": "2026-12-01T12:36:18.344Z",
+  "runner": "Newman",
+  "runner_version": "6.2.3",
+  "collection": "docs/InmoGestion360.postman_collection.json",
+  "collection_sha256": "c3ec0f851b27f126faa29c2666679d694f34b4db7155f46ac391b9898e306b2c",
+  "api": "http://localhost:3000/api",
+  "phase": "corrected_collection",
+  "credentials": "Solo memoria; no se exportaron entornos, contraseñas ni tokens.",
+  "success": true,
+  "stats": {
+    "iterations": {
+      "total": 1,
+      "failed": 0
+    },
+    "items": {
+      "total": 62,
+      "failed": 0
+    },
+    "scripts": {
+      "total": 124,
+      "failed": 0
+    },
+    "prerequests": {
+      "total": 62,
+      "failed": 0
+    },
+    "requests": {
+      "total": 62,
+      "failed": 0
+    },
+    "tests": {
+      "total": 62,
+      "failed": 0
+    },
+    "assertions": {
+      "total": 62,
+      "failed": 0
+    },
+    "testScripts": {
+      "total": 62,
+      "failed": 0
+    },
+    "prerequestScripts": {
+      "total": 62,
+      "failed": 0
+    }
+  },
+  "duration_ms": 6725,
+  "executions": [
+    {
+      "sequence": 1,
+      "group": "Autenticación y salud",
+      "name": "Iniciar sesión (configurar email y password localmente)",
+      "method": "POST",
+      "path": "/auth/login",
+      "status": 201,
+      "duration_ms": 283,
+      "response_bytes": 287,
+      "assertions": [
+        {
+          "name": "Iniciar sesión (configurar email y password localmente)",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "sequence": 2,
+      "group": "Autenticación y salud",
+      "name": "Usuario autenticado",
+      "method": "GET",
+      "path": "/auth/me",
+      "status": 200,
+      "duration_ms": 6,
+      "response_bytes": 121,
+      "assertions": [
+        {
+          "name": "Usuario autenticado",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "sequence": 3,
+      "group": "Autenticación y salud",
+      "name": "Salud",
+      "method": "GET",
+      "path": "/health",
+      "status": 200,
+      "duration_ms": 5,
+      "response_bytes": 78,
+      "assertions": [
+        {
+          "name": "Salud",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "sequence": 4,
+      "group": "Autenticación y salud",
+      "name": "Acceso sin JWT rechazado",
+      "method": "GET",
+      "path": "/inmuebles",
+      "status": 401,
+      "duration_ms": 3,
+      "response_bytes": 130,
+      "assertions": [
+        {
+          "name": "Acceso sin JWT rechazado",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "sequence": 5,
+      "group": "oficinas",
+      "name": "Listar, filtrar y paginar",
+      "method": "GET",
+      "path": "/oficinas?page=1&limit=10&sort=id&order=DESC",
+      "status": 200,
+      "duration_ms": 6,
+      "response_bytes": 1870,
+      "assertions": [
+        {
+          "name": "Listar, filtrar y paginar",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "sequence": 6,
+      "group": "oficinas",
+      "name": "Crear registro ficticio",
+      "method": "POST",
+      "path": "/oficinas",
+      "status": 201,
+      "duration_ms": 15,
+      "response_bytes": 291,
+      "assertions": [
+        {
+          "name": "Crear registro ficticio",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "sequence": 7,
+      "group": "oficinas",
+      "name": "Consultar detalle",
+      "method": "GET",
+      "path": "/oficinas/17",
+      "status": 200,
+      "duration_ms": 16,
+      "response_bytes": 306,
+      "assertions": [
+        {
+          "name": "Consultar detalle",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "sequence": 8,
+      "group": "oficinas",
+      "name": "Editar registro",
+      "method": "PATCH",
+      "path": "/oficinas/17",
+      "status": 200,
+      "duration_ms": 15,
+      "response_bytes": 291,
+      "assertions": [
+        {
+          "name": "Editar registro",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "sequence": 9,
+      "group": "propietarios",
+      "name": "Listar, filtrar y paginar",
+      "method": "GET",
+      "path": "/propietarios?page=1&limit=10&sort=id&order=DESC",
+      "status": 200,
+      "duration_ms": 7,
+      "response_bytes": 3023,
+      "assertions": [
+        {
+          "name": "Listar, filtrar y paginar",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "sequence": 10,
+      "group": "propietarios",
+      "name": "Crear registro ficticio",
+      "method": "POST",
+      "path": "/propietarios",
+      "status": 201,
+      "duration_ms": 11,
+      "response_bytes": 299,
+      "assertions": [
+        {
+          "name": "Crear registro ficticio",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "sequence": 11,
+      "group": "propietarios",
+      "name": "Consultar detalle",
+      "method": "GET",
+      "path": "/propietarios/32",
+      "status": 200,
+      "duration_ms": 9,
+      "response_bytes": 314,
+      "assertions": [
+        {
+          "name": "Consultar detalle",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "sequence": 12,
+      "group": "propietarios",
+      "name": "Editar registro",
+      "method": "PATCH",
+      "path": "/propietarios/32",
+      "status": 200,
+      "duration_ms": 17,
+      "response_bytes": 299,
+      "assertions": [
+        {
+          "name": "Editar registro",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "sequence": 13,
+      "group": "clientes",
+      "name": "Listar, filtrar y paginar",
+      "method": "GET",
+      "path": "/clientes?page=1&limit=10&sort=id&order=DESC",
+      "status": 200,
+      "duration_ms": 10,
+      "response_bytes": 3352,
+      "assertions": [
+        {
+          "name": "Listar, filtrar y paginar",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "sequence": 14,
+      "group": "clientes",
+      "name": "Crear registro ficticio",
+      "method": "POST",
+      "path": "/clientes",
+      "status": 201,
+      "duration_ms": 14,
+      "response_bytes": 282,
+      "assertions": [
+        {
+          "name": "Crear registro ficticio",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "sequence": 15,
+      "group": "clientes",
+      "name": "Consultar detalle",
+      "method": "GET",
+      "path": "/clientes/39",
+      "status": 200,
+      "duration_ms": 11,
+      "response_bytes": 295,
+      "assertions": [
+        {
+          "name": "Consultar detalle",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "sequence": 16,
+      "group": "clientes",
+      "name": "Editar registro",
+      "method": "PATCH",
+      "path": "/clientes/39",
+      "status": 200,
+      "duration_ms": 14,
+      "response_bytes": 282,
+      "assertions": [
+        {
+          "name": "Editar registro",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "sequence": 17,
+      "group": "arrendatarios",
+      "name": "Listar, filtrar y paginar",
+      "method": "GET",
+      "path": "/arrendatarios?page=1&limit=10&sort=id&order=DESC",
+      "status": 200,
+      "duration_ms": 5,
+      "response_bytes": 3773,
+      "assertions": [
+        {
+          "name": "Listar, filtrar y paginar",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "sequence": 18,
+      "group": "arrendatarios",
+      "name": "Crear registro ficticio",
+      "method": "POST",
+      "path": "/arrendatarios",
+      "status": 201,
+      "duration_ms": 7,
+      "response_bytes": 360,
+      "assertions": [
+        {
+          "name": "Crear registro ficticio",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "sequence": 19,
+      "group": "arrendatarios",
+      "name": "Consultar detalle",
+      "method": "GET",
+      "path": "/arrendatarios/50",
+      "status": 200,
+      "duration_ms": 16,
+      "response_bytes": 386,
+      "assertions": [
+        {
+          "name": "Consultar detalle",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "sequence": 20,
+      "group": "arrendatarios",
+      "name": "Editar registro",
+      "method": "PATCH",
+      "path": "/arrendatarios/50",
+      "status": 200,
+      "duration_ms": 16,
+      "response_bytes": 360,
+      "assertions": [
+        {
+          "name": "Editar registro",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "sequence": 21,
+      "group": "inmuebles",
+      "name": "Listar, filtrar y paginar",
+      "method": "GET",
+      "path": "/inmuebles?page=1&limit=10&sort=id&order=DESC",
+      "status": 200,
+      "duration_ms": 8,
+      "response_bytes": 9487,
+      "assertions": [
+        {
+          "name": "Listar, filtrar y paginar",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "sequence": 22,
+      "group": "inmuebles",
+      "name": "Crear registro ficticio",
+      "method": "POST",
+      "path": "/inmuebles",
+      "status": 201,
+      "duration_ms": 13,
+      "response_bytes": 599,
+      "assertions": [
+        {
+          "name": "Crear registro ficticio",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "sequence": 23,
+      "group": "inmuebles",
+      "name": "Consultar detalle",
+      "method": "GET",
+      "path": "/inmuebles/90",
+      "status": 200,
+      "duration_ms": 11,
+      "response_bytes": 780,
+      "assertions": [
+        {
+          "name": "Consultar detalle",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "sequence": 24,
+      "group": "inmuebles",
+      "name": "Editar registro",
+      "method": "PATCH",
+      "path": "/inmuebles/90",
+      "status": 200,
+      "duration_ms": 12,
+      "response_bytes": 614,
+      "assertions": [
+        {
+          "name": "Editar registro",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "sequence": 25,
+      "group": "Visitas",
+      "name": "Listar historial",
+      "method": "GET",
+      "path": "/visitas?inmueble_id=90",
+      "status": 200,
+      "duration_ms": 8,
+      "response_bytes": 41,
+      "assertions": [
+        {
+          "name": "Listar historial",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "sequence": 26,
+      "group": "Visitas",
+      "name": "Programar",
+      "method": "POST",
+      "path": "/visitas",
+      "status": 201,
+      "duration_ms": 10,
+      "response_bytes": 204,
+      "assertions": [
+        {
+          "name": "Programar",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "sequence": 27,
+      "group": "Visitas",
+      "name": "Reprogramar (usar fecha YYYY-MM-DD)",
+      "method": "PATCH",
+      "path": "/visitas/33",
+      "status": 200,
+      "duration_ms": 10,
+      "response_bytes": 204,
+      "assertions": [
+        {
+          "name": "Reprogramar (usar fecha YYYY-MM-DD)",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "sequence": 28,
+      "group": "Visitas",
+      "name": "Cancelar",
+      "method": "PATCH",
+      "path": "/visitas/33",
+      "status": 200,
+      "duration_ms": 6,
+      "response_bytes": 203,
+      "assertions": [
+        {
+          "name": "Cancelar",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "sequence": 29,
+      "group": "Contratos",
+      "name": "Listar",
+      "method": "GET",
+      "path": "/contratos",
+      "status": 200,
+      "duration_ms": 12,
+      "response_bytes": 8067,
+      "assertions": [
+        {
+          "name": "Listar",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "sequence": 30,
+      "group": "Contratos",
+      "name": "Crear (ajustar fechas)",
+      "method": "POST",
+      "path": "/contratos",
+      "status": 201,
+      "duration_ms": 14,
+      "response_bytes": 401,
+      "assertions": [
+        {
+          "name": "Crear (ajustar fechas)",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "sequence": 31,
+      "group": "Contratos",
+      "name": "Activar",
+      "method": "POST",
+      "path": "/contratos/83/activar",
+      "status": 201,
+      "duration_ms": 14,
+      "response_bytes": 398,
+      "assertions": [
+        {
+          "name": "Activar",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "sequence": 32,
+      "group": "Contratos",
+      "name": "Crear contrato pendiente con período superpuesto",
+      "method": "POST",
+      "path": "/contratos",
+      "status": 201,
+      "duration_ms": 10,
+      "response_bytes": 401,
+      "assertions": [
+        {
+          "name": "Crear contrato pendiente con período superpuesto",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "sequence": 33,
+      "group": "Contratos",
+      "name": "Activación superpuesta rechazada con 409",
+      "method": "POST",
+      "path": "/contratos/84/activar",
+      "status": 409,
+      "duration_ms": 10,
+      "response_bytes": 161,
+      "assertions": [
+        {
+          "name": "Activación superpuesta rechazada con 409",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "sequence": 34,
+      "group": "Contratos",
+      "name": "Renovar (ajustar fechas)",
+      "method": "POST",
+      "path": "/contratos/83/renovar",
+      "status": 201,
+      "duration_ms": 12,
+      "response_bytes": 401,
+      "assertions": [
+        {
+          "name": "Renovar (ajustar fechas)",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "sequence": 35,
+      "group": "Contratos",
+      "name": "Finalizar",
+      "method": "POST",
+      "path": "/contratos/83/finalizar",
+      "status": 201,
+      "duration_ms": 12,
+      "response_bytes": 402,
+      "assertions": [
+        {
+          "name": "Finalizar",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "sequence": 36,
+      "group": "Contratos",
+      "name": "Cancelar",
+      "method": "POST",
+      "path": "/contratos/85/cancelar",
+      "status": 201,
+      "duration_ms": 8,
+      "response_bytes": 401,
+      "assertions": [
+        {
+          "name": "Cancelar",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "sequence": 37,
+      "group": "Obligaciones y pagos",
+      "name": "Listar obligaciones",
+      "method": "GET",
+      "path": "/obligaciones?contrato_id=83",
+      "status": 200,
+      "duration_ms": 10,
+      "response_bytes": 41,
+      "assertions": [
+        {
+          "name": "Listar obligaciones",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "sequence": 38,
+      "group": "Obligaciones y pagos",
+      "name": "Crear período (ajustar fecha)",
+      "method": "POST",
+      "path": "/obligaciones",
+      "status": 201,
+      "duration_ms": 10,
+      "response_bytes": 209,
+      "assertions": [
+        {
+          "name": "Crear período (ajustar fecha)",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "sequence": 39,
+      "group": "Obligaciones y pagos",
+      "name": "Pago parcial",
+      "method": "POST",
+      "path": "/pagos",
+      "status": 201,
+      "duration_ms": 11,
+      "response_bytes": 224,
+      "assertions": [
+        {
+          "name": "Pago parcial",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "sequence": 40,
+      "group": "Obligaciones y pagos",
+      "name": "Pago restante",
+      "method": "POST",
+      "path": "/pagos",
+      "status": 201,
+      "duration_ms": 12,
+      "response_bytes": 213,
+      "assertions": [
+        {
+          "name": "Pago restante",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "sequence": 41,
+      "group": "Obligaciones y pagos",
+      "name": "Listar pagos",
+      "method": "GET",
+      "path": "/pagos?contrato_id=83",
+      "status": 200,
+      "duration_ms": 7,
+      "response_bytes": 793,
+      "assertions": [
+        {
+          "name": "Listar pagos",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "sequence": 42,
+      "group": "Garantías",
+      "name": "Resumen",
+      "method": "GET",
+      "path": "/garantias?contrato_id=83",
+      "status": 200,
+      "duration_ms": 10,
+      "response_bytes": 41,
+      "assertions": [
+        {
+          "name": "Resumen",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "sequence": 43,
+      "group": "Garantías",
+      "name": "Recepción",
+      "method": "POST",
+      "path": "/garantias",
+      "status": 201,
+      "duration_ms": 12,
+      "response_bytes": 199,
+      "assertions": [
+        {
+          "name": "Recepción",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "sequence": 44,
+      "group": "Garantías",
+      "name": "Descuento justificado",
+      "method": "POST",
+      "path": "/garantias",
+      "status": 201,
+      "duration_ms": 9,
+      "response_bytes": 198,
+      "assertions": [
+        {
+          "name": "Descuento justificado",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "sequence": 45,
+      "group": "Garantías",
+      "name": "Devolución parcial",
+      "method": "POST",
+      "path": "/garantias",
+      "status": 201,
+      "duration_ms": 12,
+      "response_bytes": 195,
+      "assertions": [
+        {
+          "name": "Devolución parcial",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "sequence": 46,
+      "group": "Dashboard y reportes",
+      "name": "Indicadores y gráficos",
+      "method": "GET",
+      "path": "/dashboard",
+      "status": 200,
+      "duration_ms": 243,
+      "response_bytes": 2929,
+      "assertions": [
+        {
+          "name": "Indicadores y gráficos",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "sequence": 47,
+      "group": "Dashboard y reportes",
+      "name": "Reporte de contratos",
+      "method": "GET",
+      "path": "/reportes?tipo=contratos",
+      "status": 200,
+      "duration_ms": 16,
+      "response_bytes": 3791,
+      "assertions": [
+        {
+          "name": "Reporte de contratos",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "sequence": 48,
+      "group": "Dashboard y reportes",
+      "name": "Excel",
+      "method": "GET",
+      "path": "/reportes/excel?tipo=contratos",
+      "status": 200,
+      "duration_ms": 15,
+      "response_bytes": 8111,
+      "assertions": [
+        {
+          "name": "Excel",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "sequence": 49,
+      "group": "Autorización de agente y arrendatario",
+      "name": "Autenticar arrendatario para verificar aislamiento",
+      "method": "POST",
+      "path": "/auth/login",
+      "status": 201,
+      "duration_ms": 265,
+      "response_bytes": 289,
+      "assertions": [
+        {
+          "name": "Autenticar arrendatario para verificar aislamiento",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "sequence": 50,
+      "group": "Autorización de agente y arrendatario",
+      "name": "Arrendatario consulta exclusivamente sus contratos",
+      "method": "GET",
+      "path": "/contratos?limit=100",
+      "status": 200,
+      "duration_ms": 11,
+      "response_bytes": 1492,
+      "assertions": [
+        {
+          "name": "Arrendatario consulta exclusivamente sus contratos",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "sequence": 51,
+      "group": "Autorización de agente y arrendatario",
+      "name": "Identificador ajeno no amplía el acceso del arrendatario",
+      "method": "GET",
+      "path": "/contratos?arrendatario_id=50",
+      "status": 200,
+      "duration_ms": 7,
+      "response_bytes": 41,
+      "assertions": [
+        {
+          "name": "Identificador ajeno no amplía el acceso del arrendatario",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "sequence": 52,
+      "group": "Autorización de agente y arrendatario",
+      "name": "Autenticar agente para verificar permisos",
+      "method": "POST",
+      "path": "/auth/login",
+      "status": 201,
+      "duration_ms": 272,
+      "response_bytes": 280,
+      "assertions": [
+        {
+          "name": "Autenticar agente para verificar permisos",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "sequence": 53,
+      "group": "Autorización de agente y arrendatario",
+      "name": "Agente no puede consultar usuarios",
+      "method": "GET",
+      "path": "/usuarios",
+      "status": 403,
+      "duration_ms": 5,
+      "response_bytes": 138,
+      "assertions": [
+        {
+          "name": "Agente no puede consultar usuarios",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "sequence": 54,
+      "group": "Autorización de agente y arrendatario",
+      "name": "Agente no puede registrar pagos",
+      "method": "POST",
+      "path": "/pagos",
+      "status": 403,
+      "duration_ms": 4,
+      "response_bytes": 138,
+      "assertions": [
+        {
+          "name": "Agente no puede registrar pagos",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "sequence": 55,
+      "group": "Pruebas inválidas",
+      "name": "Sobrepago rechazado",
+      "method": "POST",
+      "path": "/pagos",
+      "status": 409,
+      "duration_ms": 18,
+      "response_bytes": 135,
+      "assertions": [
+        {
+          "name": "Sobrepago rechazado",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "sequence": 56,
+      "group": "Pruebas inválidas",
+      "name": "Importe negativo rechazado",
+      "method": "POST",
+      "path": "/pagos",
+      "status": 400,
+      "duration_ms": 5,
+      "response_bytes": 134,
+      "assertions": [
+        {
+          "name": "Importe negativo rechazado",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "sequence": 57,
+      "group": "Pruebas inválidas",
+      "name": "Período duplicado rechazado",
+      "method": "POST",
+      "path": "/obligaciones",
+      "status": 409,
+      "duration_ms": 8,
+      "response_bytes": 151,
+      "assertions": [
+        {
+          "name": "Período duplicado rechazado",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "sequence": 58,
+      "group": "Pruebas inválidas",
+      "name": "Descuento excesivo rechazado",
+      "method": "POST",
+      "path": "/garantias",
+      "status": 409,
+      "duration_ms": 9,
+      "response_bytes": 154,
+      "assertions": [
+        {
+          "name": "Descuento excesivo rechazado",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "sequence": 59,
+      "group": "Pruebas inválidas",
+      "name": "Arrendatario no puede consultar contrato ajeno",
+      "method": "GET",
+      "path": "/contratos/82",
+      "status": 404,
+      "duration_ms": 6,
+      "response_bytes": 123,
+      "assertions": [
+        {
+          "name": "Arrendatario no puede consultar contrato ajeno",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "sequence": 60,
+      "group": "Pruebas inválidas",
+      "name": "Eliminar propietario relacionado rechazado",
+      "method": "DELETE",
+      "path": "/propietarios/32",
+      "status": 409,
+      "duration_ms": 4,
+      "response_bytes": 148,
+      "assertions": [
+        {
+          "name": "Eliminar propietario relacionado rechazado",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "sequence": 61,
+      "group": "Eliminar registro sin relaciones (CRUD)",
+      "name": "Crear cliente independiente para eliminación",
+      "method": "POST",
+      "path": "/clientes",
+      "status": 201,
+      "duration_ms": 13,
+      "response_bytes": 283,
+      "assertions": [
+        {
+          "name": "Crear cliente independiente para eliminación",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "sequence": 62,
+      "group": "Eliminar registro sin relaciones (CRUD)",
+      "name": "Eliminar cliente independiente",
+      "method": "DELETE",
+      "path": "/clientes/40",
+      "status": 200,
+      "duration_ms": 13,
+      "response_bytes": 41,
+      "assertions": [
+        {
+          "name": "Eliminar cliente independiente",
+          "passed": true
+        }
+      ]
+    }
+  ],
+  "failures": []
+}

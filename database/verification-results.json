@@ -1,0 +1,137 @@
+{
+  "executed_at": "2026-12-01T04:33:15.567Z",
+  "database": "inmogestion360",
+  "env_sha256": "1b7d1be299b4d00d6e9b732aa450a7fb92cfe0f5786079b636d43069e4aa804c",
+  "checks": [
+    {
+      "name": "Cantidades mínimas reales",
+      "passed": true,
+      "detail": {
+        "oficinas": 5,
+        "propietarios": 10,
+        "inmuebles": 28,
+        "inmueble_imagenes": 75,
+        "clientes": 12,
+        "visitas": 23,
+        "arrendatarios": 17,
+        "contratos": 27,
+        "obligaciones_mensuales": 123,
+        "pagos": 96,
+        "movimientos_garantia": 30,
+        "usuarios": 6
+      }
+    },
+    {
+      "name": "Obligaciones dentro de los meses contractuales",
+      "passed": true
+    },
+    {
+      "name": "Saldos de obligaciones no negativos",
+      "passed": true
+    },
+    {
+      "name": "Saldos de garantías no negativos",
+      "passed": true
+    },
+    {
+      "name": "DATE se interpreta como fecha de calendario sin zona horaria",
+      "passed": true
+    },
+    {
+      "name": "Contrato pendiente conserva reserva manual",
+      "passed": true
+    },
+    {
+      "name": "Activación actualiza disponibilidad",
+      "passed": true
+    },
+    {
+      "name": "Finalización libera inmueble al terminar último contrato activo",
+      "passed": true
+    },
+    {
+      "name": "NOT NULL en datos obligatorios",
+      "passed": true,
+      "detail": "PostgreSQL 23502"
+    },
+    {
+      "name": "CHECK de precio negativo",
+      "passed": true,
+      "detail": "PostgreSQL 23514"
+    },
+    {
+      "name": "Referencia única",
+      "passed": true,
+      "detail": "PostgreSQL 23505"
+    },
+    {
+      "name": "Integridad referencial propietario",
+      "passed": true,
+      "detail": "PostgreSQL 23503"
+    },
+    {
+      "name": "Obligación mensual duplicada",
+      "passed": true,
+      "detail": "PostgreSQL 23505"
+    },
+    {
+      "name": "Pago superior al saldo",
+      "passed": true,
+      "detail": "PostgreSQL 23514"
+    },
+    {
+      "name": "Pago negativo",
+      "passed": true,
+      "detail": "PostgreSQL 23514"
+    },
+    {
+      "name": "Recepción superior a garantía pactada",
+      "passed": true,
+      "detail": "PostgreSQL 23514"
+    },
+    {
+      "name": "Devolución superior a garantía disponible",
+      "passed": true,
+      "detail": "PostgreSQL 23514"
+    },
+    {
+      "name": "Visita duplicada",
+      "passed": true,
+      "detail": "PostgreSQL 23505"
+    },
+    {
+      "name": "Pagos concurrentes no sobrepasan saldo",
+      "passed": true,
+      "detail": "Una operación confirmó y la segunda fue rechazada (23514)"
+    },
+    {
+      "name": "Devoluciones concurrentes no sobrepasan garantía",
+      "passed": true,
+      "detail": "Una operación confirmó y la segunda fue rechazada (23514)"
+    },
+    {
+      "name": "Contratos concurrentes superpuestos excluidos",
+      "passed": true,
+      "detail": "Una operación confirmó y la segunda fue rechazada (23P01)"
+    },
+    {
+      "name": "Fixtures retirados sin alterar datos de demostración",
+      "passed": true
+    }
+  ],
+  "counts": {
+    "oficinas": 5,
+    "propietarios": 10,
+    "inmuebles": 28,
+    "inmueble_imagenes": 75,
+    "clientes": 12,
+    "visitas": 23,
+    "arrendatarios": 17,
+    "contratos": 27,
+    "obligaciones_mensuales": 123,
+    "pagos": 96,
+    "movimientos_garantia": 30,
+    "usuarios": 6
+  },
+  "success": true
+}

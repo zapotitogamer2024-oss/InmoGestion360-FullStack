@@ -1,0 +1,300 @@
+{
+  "executed_at": "2026-12-01T12:59:51.602Z",
+  "mode": "read-only-local-no-network",
+  "git": {
+    "initialized": true,
+    "tracked_files": 99,
+    "staged_files": 99,
+    "reachable_commits": 0,
+    "reflog_entries": 0,
+    "refs": [],
+    "objects": 99,
+    "object_types": {
+      "blob": 99,
+      "tree": 0,
+      "commit": 0,
+      "tag": 0
+    },
+    "remotes": [
+      {
+        "name": "origin",
+        "transport": "https",
+        "host": "github.com",
+        "embedded_credentials": false
+      }
+    ]
+  },
+  "scan": {
+    "working_files": 99,
+    "git_objects": 99,
+    "includes_unreachable_objects": true,
+    "known_local_secret_values_loaded": true,
+    "values_persisted": false,
+    "patterns": [
+      "private_key",
+      "github_token",
+      "aws_access_key",
+      "jwt_token",
+      "bcrypt_hash",
+      "credential_url"
+    ],
+    "findings": [],
+    "sensitive_tracked_files": [],
+    "suspicious_included_names": []
+  },
+  "artifact_inspections": [
+    {
+      "path": "docs/evidencias/01-dashboard.png",
+      "format": "PNG",
+      "chunk_types": [
+        "IHDR",
+        "IDAT",
+        "IEND"
+      ],
+      "metadata_chunks": 0,
+      "metadata_scanned": true
+    },
+    {
+      "path": "docs/evidencias/02-catalogo.png",
+      "format": "PNG",
+      "chunk_types": [
+        "IHDR",
+        "IDAT",
+        "IEND"
+      ],
+      "metadata_chunks": 0,
+      "metadata_scanned": true
+    },
+    {
+      "path": "docs/evidencias/03-inmuebles.png",
+      "format": "PNG",
+      "chunk_types": [
+        "IHDR",
+        "IDAT",
+        "IEND"
+      ],
+      "metadata_chunks": 0,
+      "metadata_scanned": true
+    },
+    {
+      "path": "docs/evidencias/04-arrendatarios.png",
+      "format": "PNG",
+      "chunk_types": [
+        "IHDR",
+        "IDAT",
+        "IEND"
+      ],
+      "metadata_chunks": 0,
+      "metadata_scanned": true
+    },
+    {
+      "path": "docs/evidencias/05-contratos.png",
+      "format": "PNG",
+      "chunk_types": [
+        "IHDR",
+        "IDAT",
+        "IEND"
+      ],
+      "metadata_chunks": 0,
+      "metadata_scanned": true
+    },
+    {
+      "path": "docs/evidencias/06-pagos.png",
+      "format": "PNG",
+      "chunk_types": [
+        "IHDR",
+        "IDAT",
+        "IEND"
+      ],
+      "metadata_chunks": 0,
+      "metadata_scanned": true
+    },
+    {
+      "path": "docs/evidencias/07-garantias.png",
+      "format": "PNG",
+      "chunk_types": [
+        "IHDR",
+        "IDAT",
+        "IEND"
+      ],
+      "metadata_chunks": 0,
+      "metadata_scanned": true
+    },
+    {
+      "path": "docs/evidencias/08-consultas.png",
+      "format": "PNG",
+      "chunk_types": [
+        "IHDR",
+        "IDAT",
+        "IEND"
+      ],
+      "metadata_chunks": 0,
+      "metadata_scanned": true
+    },
+    {
+      "path": "docs/evidencias/09-reportes.png",
+      "format": "PNG",
+      "chunk_types": [
+        "IHDR",
+        "IDAT",
+        "IEND"
+      ],
+      "metadata_chunks": 0,
+      "metadata_scanned": true
+    },
+    {
+      "path": "docs/evidencias/10-swagger.png",
+      "format": "PNG",
+      "chunk_types": [
+        "IHDR",
+        "IDAT",
+        "IEND"
+      ],
+      "metadata_chunks": 0,
+      "metadata_scanned": true
+    },
+    {
+      "path": "docs/evidencias/11-pruebas.png",
+      "format": "PNG",
+      "chunk_types": [
+        "IHDR",
+        "IDAT",
+        "IEND"
+      ],
+      "metadata_chunks": 0,
+      "metadata_scanned": true
+    },
+    {
+      "path": "docs/evidencias/ingresos-mes-actual.xlsx",
+      "format": "XLSX",
+      "entries_scanned": 10,
+      "contents_decompressed": true
+    },
+    {
+      "path": "docs/evidencias/ingresos-verificado.xlsx",
+      "format": "XLSX",
+      "entries_scanned": 10,
+      "contents_decompressed": true
+    }
+  ],
+  "ignore_checks": [
+    {
+      "path": ".env",
+      "ignored": true
+    },
+    {
+      "path": "backend/.env",
+      "ignored": true
+    },
+    {
+      "path": "frontend/.env.local",
+      "ignored": true
+    },
+    {
+      "path": "backend/.demo-credentials.json",
+      "ignored": true
+    },
+    {
+      "path": ".demo-credentials-copy.json",
+      "ignored": true
+    },
+    {
+      "path": "backend/.jwt-secret",
+      "ignored": true
+    },
+    {
+      "path": ".jwt-secret",
+      "ignored": true
+    },
+    {
+      "path": "backend/node_modules/test/file.js",
+      "ignored": true
+    },
+    {
+      "path": "frontend/node_modules/test/file.js",
+      "ignored": true
+    },
+    {
+      "path": "backend/dist/main.js",
+      "ignored": true
+    },
+    {
+      "path": "frontend/dist/app.js",
+      "ignored": true
+    },
+    {
+      "path": ".local/newman-report.json",
+      "ignored": true
+    },
+    {
+      "path": ".local/env-export.json",
+      "ignored": true
+    },
+    {
+      "path": ".local/storage-state.json",
+      "ignored": true
+    },
+    {
+      "path": "backend/.local/token.json",
+      "ignored": true
+    },
+    {
+      "path": "newman/report.json",
+      "ignored": true
+    },
+    {
+      "path": "newman-report.json",
+      "ignored": true
+    },
+    {
+      "path": "playwright-report/index.html",
+      "ignored": true
+    },
+    {
+      "path": "test-results/example.txt",
+      "ignored": true
+    },
+    {
+      "path": "blob-report/result.zip",
+      "ignored": true
+    },
+    {
+      "path": "playwright/.auth/admin.json",
+      "ignored": true
+    },
+    {
+      "path": ".auth/state.json",
+      "ignored": true
+    },
+    {
+      "path": "capture.har",
+      "ignored": true
+    },
+    {
+      "path": "temporary.tmp",
+      "ignored": true
+    },
+    {
+      "path": "temporary.temp",
+      "ignored": true
+    },
+    {
+      "path": "backup.bak",
+      "ignored": true
+    },
+    {
+      "path": "editor.swp",
+      "ignored": true
+    },
+    {
+      "path": "backend/uploads/example.jpg",
+      "ignored": true
+    }
+  ],
+  "env_example_allowed": true,
+  "success": true,
+  "limitations": [
+    "La auditoría identifica coincidencias con secretos locales y patrones de tokens de alta confianza; no demuestra ausencia absoluta de otros secretos desconocidos.",
+    "Los objetos Git se leen localmente; no se contactan remotos ni se publica, prepara, confirma, reescribe o elimina contenido."
+  ]
+}

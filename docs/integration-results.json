@@ -1,0 +1,153 @@
+{
+  "executedAt": "2026-12-01T04:29:42.578Z",
+  "base": "http://localhost:3000/api",
+  "passed": 29,
+  "failed": 0,
+  "results": [
+    {
+      "name": "Endpoint de salud conecta con PostgreSQL",
+      "ok": true,
+      "milliseconds": 125
+    },
+    {
+      "name": "Rechazo de acceso sin token",
+      "ok": true,
+      "milliseconds": 8
+    },
+    {
+      "name": "Rechazo de contraseña incorrecta",
+      "ok": true,
+      "milliseconds": 377
+    },
+    {
+      "name": "Autenticación de los tres roles sin exponer hashes",
+      "ok": true,
+      "milliseconds": 1019
+    },
+    {
+      "name": "Dashboard devuelve indicadores y gráficos reales",
+      "ok": true,
+      "milliseconds": 30
+    },
+    {
+      "name": "Registro y consulta persistida de inmueble",
+      "ok": true,
+      "milliseconds": 69
+    },
+    {
+      "name": "Registro de arrendatario",
+      "ok": true,
+      "milliseconds": 9
+    },
+    {
+      "name": "Creación y activación de contrato",
+      "ok": true,
+      "milliseconds": 61
+    },
+    {
+      "name": "Rechazo de contratos superpuestos",
+      "ok": true,
+      "milliseconds": 17
+    },
+    {
+      "name": "Activaciones concurrentes admiten un solo contrato",
+      "ok": true,
+      "milliseconds": 38
+    },
+    {
+      "name": "Canon contractual se conserva al cambiar el precio publicado",
+      "ok": true,
+      "milliseconds": 26
+    },
+    {
+      "name": "Edición parcial conserva los campos del contrato",
+      "ok": true,
+      "milliseconds": 12
+    },
+    {
+      "name": "Creación de obligación y rechazo de período duplicado",
+      "ok": true,
+      "milliseconds": 20
+    },
+    {
+      "name": "Creación concurrente de obligaciones respeta período único",
+      "ok": true,
+      "milliseconds": 14
+    },
+    {
+      "name": "Pago parcial recalcula saldo",
+      "ok": true,
+      "milliseconds": 23
+    },
+    {
+      "name": "Rechazo de pago superior al saldo y valor negativo",
+      "ok": true,
+      "milliseconds": 11
+    },
+    {
+      "name": "Pagos concurrentes no sobrepasan saldo",
+      "ok": true,
+      "milliseconds": 10
+    },
+    {
+      "name": "Pago completo deja saldo cero",
+      "ok": true,
+      "milliseconds": 14
+    },
+    {
+      "name": "Garantías: recepción y rechazo de sobregiro",
+      "ok": true,
+      "milliseconds": 20
+    },
+    {
+      "name": "Devoluciones concurrentes respetan el saldo de garantía",
+      "ok": true,
+      "milliseconds": 13
+    },
+    {
+      "name": "Imagen: subida persistente, actualización, validación y eliminación",
+      "ok": true,
+      "milliseconds": 71
+    },
+    {
+      "name": "Protección de eliminación con relaciones económicas",
+      "ok": true,
+      "milliseconds": 8
+    },
+    {
+      "name": "Agente no puede gestionar usuarios ni pagos",
+      "ok": true,
+      "milliseconds": 7
+    },
+    {
+      "name": "Arrendatario no consulta ni altera datos ajenos",
+      "ok": true,
+      "milliseconds": 15
+    },
+    {
+      "name": "Visita duplicada se rechaza y cancelada permite reprogramar",
+      "ok": true,
+      "milliseconds": 23
+    },
+    {
+      "name": "Renovación, finalización y cancelación actualizan disponibilidad",
+      "ok": true,
+      "milliseconds": 41
+    },
+    {
+      "name": "Dashboard cambia tras operaciones persistidas",
+      "ok": true,
+      "milliseconds": 17
+    },
+    {
+      "name": "Exportación XLSX real",
+      "ok": true,
+      "milliseconds": 68
+    },
+    {
+      "name": "Paginación y filtros en servidor",
+      "ok": true,
+      "milliseconds": 12
+    }
+  ]
+}

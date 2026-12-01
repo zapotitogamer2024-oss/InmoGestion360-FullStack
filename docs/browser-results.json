@@ -1,0 +1,259 @@
+{
+  "started_at": "2026-12-01T12:37:05.428Z",
+  "browser": "158.0.4370.45",
+  "viewport": {
+    "width": 1440,
+    "height": 1000
+  },
+  "environment": {
+    "frontend": "http://localhost:4200",
+    "backend": "http://localhost:3000"
+  },
+  "screenshots": [
+    {
+      "filename": "docs/evidencias/01-dashboard.png",
+      "description": "Panel general autenticado, indicadores y ocho gráficos obtenidos de la API real.",
+      "url": "http://localhost:4200/dashboard",
+      "title": "InmoGestión 360 · Administración inmobiliaria",
+      "captured_at": "2026-12-01T12:37:08.911Z",
+      "bytes": 364763,
+      "sha256": "293e01980cdc63ace8e52ddbc01fa8dc92c692941db8b85e62ff439ec36dc2d9",
+      "full_page": true
+    },
+    {
+      "filename": "docs/evidencias/02-catalogo.png",
+      "description": "Catálogo real en tarjetas, con búsqueda por referencia INM- aplicada desde la interfaz y fotografías cargadas.",
+      "url": "http://localhost:4200/inmuebles",
+      "title": "InmoGestión 360 · Administración inmobiliaria",
+      "captured_at": "2026-12-01T12:37:12.253Z",
+      "bytes": 1802726,
+      "sha256": "85a1cd406d6af1e95f1282a8334bfdf9b68c07bbef844cef939f286c777dc949",
+      "full_page": true
+    },
+    {
+      "filename": "docs/evidencias/03-inmuebles.png",
+      "description": "Mismos inmuebles del catálogo en la vista de tabla funcional.",
+      "url": "http://localhost:4200/inmuebles",
+      "title": "InmoGestión 360 · Administración inmobiliaria",
+      "captured_at": "2026-12-01T12:37:13.234Z",
+      "bytes": 235675,
+      "sha256": "ded7857720cbe0c5677dae1f8bcd34c867730d8b53b2c64aff49a968576b0a37",
+      "full_page": true
+    },
+    {
+      "filename": "docs/evidencias/04-arrendatarios.png",
+      "description": "Arrendatarios reales consultados desde la API.",
+      "url": "http://localhost:4200/arrendatarios",
+      "title": "InmoGestión 360 · Administración inmobiliaria",
+      "captured_at": "2026-12-01T12:37:15.642Z",
+      "bytes": 189764,
+      "sha256": "4a83a1ff90dc3c427309f02aba0ebf4d2799196b12310b38f2734f030ebeee3d",
+      "full_page": true
+    },
+    {
+      "filename": "docs/evidencias/05-contratos.png",
+      "description": "Contratos reales y sus estados, códigos, inmuebles y vencimientos.",
+      "url": "http://localhost:4200/contratos",
+      "title": "InmoGestión 360 · Administración inmobiliaria",
+      "captured_at": "2026-12-01T12:37:16.741Z",
+      "bytes": 209149,
+      "sha256": "9a7a6f82a6d048056bff225f1ec972e48ae44c4eece5e428c9582d43bba63ff7",
+      "full_page": true
+    },
+    {
+      "filename": "docs/evidencias/06-pagos.png",
+      "description": "Historial real de pagos con valor, método y comprobante.",
+      "url": "http://localhost:4200/pagos",
+      "title": "InmoGestión 360 · Administración inmobiliaria",
+      "captured_at": "2026-12-01T12:37:17.806Z",
+      "bytes": 171366,
+      "sha256": "58d59a5ebd8a1e166181159ad6517a33eeab3a5eaabc2cbd2f2f8a043f31ff37",
+      "full_page": true
+    },
+    {
+      "filename": "docs/evidencias/07-garantias.png",
+      "description": "Movimientos reales de garantías y saldo por devolver.",
+      "url": "http://localhost:4200/garantias",
+      "title": "InmoGestión 360 · Administración inmobiliaria",
+      "captured_at": "2026-12-01T12:37:18.854Z",
+      "bytes": 205727,
+      "sha256": "7580765edaad78182719886c8c394ebd345ff0145bf7b1cf1d8215d185f6eb03",
+      "full_page": true
+    },
+    {
+      "filename": "docs/evidencias/08-consultas.png",
+      "description": "Consulta avanzada real de ocupación por inmueble con fechas aplicadas desde la interfaz.",
+      "url": "http://localhost:4200/reportes?tipo=ocupacion",
+      "title": "InmoGestión 360 · Administración inmobiliaria",
+      "captured_at": "2026-12-01T12:37:20.331Z",
+      "bytes": 181647,
+      "sha256": "d1b66cfad2684097eb523208aab11cf50166d286c428f2dfc45494bc1b412d51",
+      "full_page": true
+    },
+    {
+      "filename": "docs/evidencias/09-reportes.png",
+      "description": "Reporte real de ingresos y botón de exportación Excel verificado mediante una descarga auténtica.",
+      "url": "http://localhost:4200/reportes?tipo=ingresos",
+      "title": "InmoGestión 360 · Administración inmobiliaria",
+      "captured_at": "2026-12-01T12:37:21.706Z",
+      "bytes": 201079,
+      "sha256": "f77e938a517aee97eef8aca749fda83e945126ec5d7a4ed77df17605307279da",
+      "full_page": true
+    },
+    {
+      "filename": "docs/evidencias/10-swagger.png",
+      "description": "Swagger/OpenAPI real servido por NestJS en localhost:3000/api/docs.",
+      "url": "http://localhost:3000/api/docs",
+      "title": "Swagger UI",
+      "captured_at": "2026-12-01T12:37:23.212Z",
+      "bytes": 65721,
+      "sha256": "e09d853c40aec2beec26773d57f606111defd878be9274ad3c1af99c88749699",
+      "full_page": false
+    },
+    {
+      "filename": "docs/evidencias/11-pruebas.png",
+      "description": "Informe HTML local de la ejecución real de Newman, derivado de su JSON sin credenciales.",
+      "url": "file:///C:/Users/Ing.Chichobello/Documents/PROGRAMACION%20MOVIL/Angular/P2H2-Angular-Moviliarios-BackEnd-AngularMaterial/docs/evidencias/11-pruebas.html",
+      "title": "Resultados reales de Newman · InmoGestión 360",
+      "captured_at": "2026-12-01T12:37:24.230Z",
+      "bytes": 217273,
+      "sha256": "f9732291cba3281467e58a4a8ae4903cd9789b88bb7125be2ad4829af051bf2b",
+      "full_page": true
+    }
+  ],
+  "checks": [
+    {
+      "name": "Inicio de sesión real y ocho gráficos renderizados",
+      "passed": true,
+      "charts": [
+        {
+          "chart": "ingresos",
+          "width": 655,
+          "height": 235,
+          "painted_pixels": 79592
+        },
+        {
+          "chart": "estados",
+          "width": 342,
+          "height": 260,
+          "painted_pixels": 20291
+        },
+        {
+          "chart": "contratos_ciudad",
+          "width": 308,
+          "height": 230,
+          "painted_pixels": 14550
+        },
+        {
+          "chart": "cobros",
+          "width": 308,
+          "height": 230,
+          "painted_pixels": 14884
+        },
+        {
+          "chart": "alquilados_oficina",
+          "width": 308,
+          "height": 230,
+          "painted_pixels": 13843
+        },
+        {
+          "chart": "inmuebles_ciudad",
+          "width": 308,
+          "height": 230,
+          "painted_pixels": 17260
+        },
+        {
+          "chart": "tipos",
+          "width": 308,
+          "height": 230,
+          "painted_pixels": 12594
+        },
+        {
+          "chart": "visitas",
+          "width": 308,
+          "height": 230,
+          "painted_pixels": 15619
+        }
+      ]
+    },
+    {
+      "name": "Búsqueda real del catálogo por referencia",
+      "passed": true,
+      "query": "INM-",
+      "total": 25
+    },
+    {
+      "name": "Catálogo de inmuebles con tarjetas y fotografías",
+      "passed": true,
+      "displayed_cards": 12
+    },
+    {
+      "name": "Cambio funcional a vista de tabla de inmuebles",
+      "passed": true,
+      "displayed_rows": 12
+    },
+    {
+      "name": "Detalle real de inmueble, galería y oficinas",
+      "passed": true,
+      "reference": "Inmuebles\n/\nINM-0025",
+      "image_count": 3
+    },
+    {
+      "name": "Ruta funcional /arrendatarios",
+      "passed": true,
+      "displayed_rows": 10
+    },
+    {
+      "name": "Ruta funcional /contratos",
+      "passed": true,
+      "displayed_rows": 10
+    },
+    {
+      "name": "Ruta funcional /pagos",
+      "passed": true,
+      "displayed_rows": 10
+    },
+    {
+      "name": "Ruta funcional /garantias",
+      "passed": true,
+      "displayed_rows": 10
+    },
+    {
+      "name": "Obligaciones mensuales con abonos, saldos y estados",
+      "passed": true,
+      "displayed_rows": 10
+    },
+    {
+      "name": "Consulta avanzada de ocupación filtrada desde la interfaz",
+      "passed": true,
+      "from": "2026-06-01",
+      "to": "2026-12-01",
+      "returned_rows": 10,
+      "total": 31
+    },
+    {
+      "name": "Exportación Excel iniciada desde la interfaz",
+      "passed": true,
+      "suggested_filename": "InmoGestion360-ingresos-2026-12-01.xlsx",
+      "bytes": 12773,
+      "xlsx_zip_signature": true
+    },
+    {
+      "name": "Swagger real accesible en el navegador",
+      "passed": true,
+      "operations": 64
+    },
+    {
+      "name": "Informe HTML construido exclusivamente desde resultados Newman existentes",
+      "passed": true,
+      "source": "docs/newman-results.json",
+      "source_sha256": "de31dbb091f92ae7187837fe42ab68990518516f1f2e6de1cc01daed90c8e122"
+    }
+  ],
+  "runtime_errors": [],
+  "console_errors": [],
+  "failed_requests": [],
+  "http_errors": [],
+  "finished_at": "2026-12-01T12:37:24.232Z",
+  "passed": true
+}

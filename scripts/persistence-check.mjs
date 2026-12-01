@@ -1,0 +1,22 @@
+import assert from 'node:assert/strict';
+import { readFileSync, writeFileSync } from 'node:fs';
+import { resolve } from 'node:path';
+const root = resolve(import.meta.dirname, '..');
+const fixture = JSON.parse(readFileSync(resolve(root, '.local/integration-context.json'), 'utf8'));
+const user = JSON.parse(readFileSync(resolve(root, 'backend/.demo-credentials.json'), 'utf8')).users.find(u => u.rol === 'ADMINISTRADOR');
+const login = await fetch('http://localhost:3000/api/auth/login', { method:'POST', headers:{'Content-Type':'application/json'}, body:JSON.stringify({email:user.email,password:user.password}) });
+assert.equal(login.status, 201);
+const { access_token } = await login.json();
+const get = async path => {
+  const response = await fetch('http://localhost:3000/api' + path, { headers: { Authorization: 'Bearer ' + access_token } });
+  assert.equal(response.status, 200); return response.json();
+};
+const property = await get('/inmuebles/' + fixture.propertyId); assert.equal(property.referencia, fixture.reference);
+const contract = await get('/contratos/' + fixture.contractId); assert.equal(contract.estado, 'FINALIZADO'); assert.equal(Number(contract.canon_mensual), 500);
+const payments = await get('/pagos?contrato_id=' + fixture.contractId + '&limit=100');
+assert.equal(payments.data.reduce((sum, payment) => sum + Number(payment.valor), 0), 500);
+const guarantees = await get('/garantias?contrato_id=' + fixture.contractId); assert(guarantees.data.length >= 3); assert.equal(Number(guarantees.data[0].saldo_disponible), 300);
+const front = await fetch('http://localhost:4200'); assert.equal(front.status, 200); const html = await front.text(); assert(html.includes('<app-root'));
+const report = { executedAt: new Date().toISOString(), ok: true, note: 'Ejecutado después de detener y volver a iniciar la API.', checks: ['Inmueble persistido','Contrato finalizado conserva canon','Pagos persistidos suman500','Garantía conserva saldo300','Angular devuelve200 y documento principal'] };
+writeFileSync(resolve(root, 'docs/persistence-results.json'), JSON.stringify(report, null, 2));
+console.log('PASS Persistencia después de reinicio: inmueble, contrato, pagos y garantías. Angular HTTP200.');

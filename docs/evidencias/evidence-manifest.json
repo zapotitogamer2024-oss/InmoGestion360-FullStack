@@ -1,0 +1,147 @@
+{
+  "verified_at": "2026-12-01T12:59:42.330Z",
+  "success": true,
+  "screenshots_verified": 11,
+  "browser_checks_passed": 14,
+  "newman_requests": 62,
+  "newman_assertions_passed": 62,
+  "excel_checks_passed": 23,
+  "preexisting_data_preserved": true,
+  "files": [
+    {
+      "path": "docs/evidencias/01-dashboard.png",
+      "format": "PNG",
+      "width": 1440,
+      "height": 2613,
+      "bytes": 364763,
+      "sha256": "293e01980cdc63ace8e52ddbc01fa8dc92c692941db8b85e62ff439ec36dc2d9",
+      "source_url": "http://localhost:4200/dashboard",
+      "captured_at": "2026-12-01T12:37:08.911Z"
+    },
+    {
+      "path": "docs/evidencias/02-catalogo.png",
+      "format": "PNG",
+      "width": 1440,
+      "height": 2857,
+      "bytes": 1802726,
+      "sha256": "85a1cd406d6af1e95f1282a8334bfdf9b68c07bbef844cef939f286c777dc949",
+      "source_url": "http://localhost:4200/inmuebles",
+      "captured_at": "2026-12-01T12:37:12.253Z"
+    },
+    {
+      "path": "docs/evidencias/03-inmuebles.png",
+      "format": "PNG",
+      "width": 1440,
+      "height": 1660,
+      "bytes": 235675,
+      "sha256": "ded7857720cbe0c5677dae1f8bcd34c867730d8b53b2c64aff49a968576b0a37",
+      "source_url": "http://localhost:4200/inmuebles",
+      "captured_at": "2026-12-01T12:37:13.234Z"
+    },
+    {
+      "path": "docs/evidencias/04-arrendatarios.png",
+      "format": "PNG",
+      "width": 1440,
+      "height": 1251,
+      "bytes": 189764,
+      "sha256": "4a83a1ff90dc3c427309f02aba0ebf4d2799196b12310b38f2734f030ebeee3d",
+      "source_url": "http://localhost:4200/arrendatarios",
+      "captured_at": "2026-12-01T12:37:15.642Z"
+    },
+    {
+      "path": "docs/evidencias/05-contratos.png",
+      "format": "PNG",
+      "width": 1440,
+      "height": 1311,
+      "bytes": 209149,
+      "sha256": "9a7a6f82a6d048056bff225f1ec972e48ae44c4eece5e428c9582d43bba63ff7",
+      "source_url": "http://localhost:4200/contratos",
+      "captured_at": "2026-12-01T12:37:16.741Z"
+    },
+    {
+      "path": "docs/evidencias/06-pagos.png",
+      "format": "PNG",
+      "width": 1440,
+      "height": 1316,
+      "bytes": 171366,
+      "sha256": "58d59a5ebd8a1e166181159ad6517a33eeab3a5eaabc2cbd2f2f8a043f31ff37",
+      "source_url": "http://localhost:4200/pagos",
+      "captured_at": "2026-12-01T12:37:17.806Z"
+    },
+    {
+      "path": "docs/evidencias/07-garantias.png",
+      "format": "PNG",
+      "width": 1440,
+      "height": 1323,
+      "bytes": 205727,
+      "sha256": "7580765edaad78182719886c8c394ebd345ff0145bf7b1cf1d8215d185f6eb03",
+      "source_url": "http://localhost:4200/garantias",
+      "captured_at": "2026-12-01T12:37:18.854Z"
+    },
+    {
+      "path": "docs/evidencias/08-consultas.png",
+      "format": "PNG",
+      "width": 1440,
+      "height": 1356,
+      "bytes": 181647,
+      "sha256": "d1b66cfad2684097eb523208aab11cf50166d286c428f2dfc45494bc1b412d51",
+      "source_url": "http://localhost:4200/reportes?tipo=ocupacion",
+      "captured_at": "2026-12-01T12:37:20.331Z"
+    },
+    {
+      "path": "docs/evidencias/09-reportes.png",
+      "format": "PNG",
+      "width": 1440,
+      "height": 1356,
+      "bytes": 201079,
+      "sha256": "f77e938a517aee97eef8aca749fda83e945126ec5d7a4ed77df17605307279da",
+      "source_url": "http://localhost:4200/reportes?tipo=ingresos",
+      "captured_at": "2026-12-01T12:37:21.706Z"
+    },
+    {
+      "path": "docs/evidencias/10-swagger.png",
+      "format": "PNG",
+      "width": 1440,
+      "height": 1000,
+      "bytes": 65721,
+      "sha256": "e09d853c40aec2beec26773d57f606111defd878be9274ad3c1af99c88749699",
+      "source_url": "http://localhost:3000/api/docs",
+      "captured_at": "2026-12-01T12:37:23.212Z"
+    },
+    {
+      "path": "docs/evidencias/11-pruebas.png",
+      "format": "PNG",
+      "width": 1440,
+      "height": 3211,
+      "bytes": 217273,
+      "sha256": "f9732291cba3281467e58a4a8ae4903cd9789b88bb7125be2ad4829af051bf2b",
+      "source_url": "file:///C:/Users/Ing.Chichobello/Documents/PROGRAMACION%20MOVIL/Angular/P2H2-Angular-Moviliarios-BackEnd-AngularMaterial/docs/evidencias/11-pruebas.html",
+      "captured_at": "2026-12-01T12:37:24.230Z"
+    },
+    {
+      "path": "docs/evidencias/ingresos-mes-actual.xlsx",
+      "format": "XLSX",
+      "bytes": 7279,
+      "sha256": "560be7608f7168a2064a4b1f26ce1726dee40eb6699cfbf561a970c69b73f115",
+      "rows": 7,
+      "total_usd": "1500.00",
+      "filters": {
+        "tipo": "ingresos",
+        "desde": "2026-12-01",
+        "hasta": "2026-12-31"
+      }
+    },
+    {
+      "path": "docs/evidencias/ingresos-verificado.xlsx",
+      "format": "XLSX",
+      "bytes": 7310,
+      "sha256": "f37c588343194af0ba2fe30d90d125f351e384fe7607f74c851aa617ac48f373",
+      "rows": 7,
+      "total_usd": "4200.00",
+      "filters": {
+        "tipo": "ingresos",
+        "arrendatario_id": "11"
+      }
+    }
+  ]
+}

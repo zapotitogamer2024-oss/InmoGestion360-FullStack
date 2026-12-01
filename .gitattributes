@@ -1,0 +1,8 @@
+# Preserve reproducible source files and hashes of verification artifacts.
+* text=auto eol=lf
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.webp binary
+*.xlsx binary
+*.zip binary

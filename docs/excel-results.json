@@ -1,0 +1,158 @@
+{
+  "executedAt": "2026-12-01T12:36:48.530Z",
+  "businessDate": "2026-12-01",
+  "timeZone": "America/Guayaquil",
+  "base": "http://localhost:3000/api",
+  "engine": "ExcelJS 4.4.0",
+  "mode": "Descarga original y lectura independiente; sin cambios en datos ni en libros exportados.",
+  "currency": "USD",
+  "passed": 23,
+  "failed": 0,
+  "checks": [
+    {
+      "name": "La API confirma conexión real con PostgreSQL",
+      "ok": true
+    },
+    {
+      "name": "Ingresos del mes actual de Ecuador: fuente JSON estable antes y después de la descarga",
+      "ok": true
+    },
+    {
+      "name": "Ingresos del mes actual de Ecuador: Content-Type XLSX y nombre de archivo",
+      "ok": true
+    },
+    {
+      "name": "Ingresos del mes actual de Ecuador: firma ZIP PK de un archivo XLSX real",
+      "ok": true
+    },
+    {
+      "name": "Ingresos del mes actual de Ecuador: datos presentes cuando se exigen",
+      "ok": true
+    },
+    {
+      "name": "Ingresos del mes actual de Ecuador: estructura OpenXML y CRC del ZIP válidos",
+      "ok": true
+    },
+    {
+      "name": "Ingresos del mes actual de Ecuador: ExcelJS abre el libro y encuentra una hoja",
+      "ok": true
+    },
+    {
+      "name": "Ingresos del mes actual de Ecuador: cabeceras y cantidad de filas coinciden con JSON",
+      "ok": true
+    },
+    {
+      "name": "Ingresos del mes actual de Ecuador: todas las filas y columnas coinciden con la API",
+      "ok": true
+    },
+    {
+      "name": "Ingresos del mes actual de Ecuador: importes son celdas numéricas y su suma coincide al centavo",
+      "ok": true
+    },
+    {
+      "name": "Ingresos del mes actual de Ecuador: XML conserva importes numéricos sin shared strings",
+      "ok": true
+    },
+    {
+      "name": "Ingresos del mes actual de Ecuador: archivo guardado sin alterar los bytes descargados",
+      "ok": true
+    },
+    {
+      "name": "Ingresos filtrados por arrendatario con movimientos: fuente JSON estable antes y después de la descarga",
+      "ok": true
+    },
+    {
+      "name": "Ingresos filtrados por arrendatario con movimientos: Content-Type XLSX y nombre de archivo",
+      "ok": true
+    },
+    {
+      "name": "Ingresos filtrados por arrendatario con movimientos: firma ZIP PK de un archivo XLSX real",
+      "ok": true
+    },
+    {
+      "name": "Ingresos filtrados por arrendatario con movimientos: datos presentes cuando se exigen",
+      "ok": true
+    },
+    {
+      "name": "Ingresos filtrados por arrendatario con movimientos: estructura OpenXML y CRC del ZIP válidos",
+      "ok": true
+    },
+    {
+      "name": "Ingresos filtrados por arrendatario con movimientos: ExcelJS abre el libro y encuentra una hoja",
+      "ok": true
+    },
+    {
+      "name": "Ingresos filtrados por arrendatario con movimientos: cabeceras y cantidad de filas coinciden con JSON",
+      "ok": true
+    },
+    {
+      "name": "Ingresos filtrados por arrendatario con movimientos: todas las filas y columnas coinciden con la API",
+      "ok": true
+    },
+    {
+      "name": "Ingresos filtrados por arrendatario con movimientos: importes son celdas numéricas y su suma coincide al centavo",
+      "ok": true
+    },
+    {
+      "name": "Ingresos filtrados por arrendatario con movimientos: XML conserva importes numéricos sin shared strings",
+      "ok": true
+    },
+    {
+      "name": "Ingresos filtrados por arrendatario con movimientos: archivo guardado sin alterar los bytes descargados",
+      "ok": true
+    }
+  ],
+  "cases": [
+    {
+      "name": "Ingresos del mes actual de Ecuador",
+      "filters": {
+        "tipo": "ingresos",
+        "desde": "2026-12-01",
+        "hasta": "2026-12-31"
+      },
+      "rows": 7,
+      "columns": 12,
+      "sourceRowsSha256": "6ddf3849ea18a0568fad6de7b4565870e80aced00eaec844b344730fda66b23c",
+      "sourceTotalUsd": "1500.00",
+      "excelTotalUsd": "1500.00",
+      "numericAmountCells": 7,
+      "amountRange": "C2:C8",
+      "contentType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "contentDisposition": "attachment; filename=\"inmogestion-ingresos.xlsx\"",
+      "filename": "docs/evidencias/ingresos-mes-actual.xlsx",
+      "sha256": "560be7608f7168a2064a4b1f26ce1726dee40eb6699cfbf561a970c69b73f115",
+      "bytes": 7279,
+      "worksheets": [
+        "Reporte"
+      ],
+      "zipEntries": 10,
+      "rowsMatch": true,
+      "milliseconds": 101
+    },
+    {
+      "name": "Ingresos filtrados por arrendatario con movimientos",
+      "filters": {
+        "tipo": "ingresos",
+        "arrendatario_id": "11"
+      },
+      "rows": 7,
+      "columns": 12,
+      "sourceRowsSha256": "e5d0b590e6c6b1ae8fa93f21784740e05535a2b7893c06e9d2a3c33629d61cfa",
+      "sourceTotalUsd": "4200.00",
+      "excelTotalUsd": "4200.00",
+      "numericAmountCells": 7,
+      "amountRange": "C2:C8",
+      "contentType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "contentDisposition": "attachment; filename=\"inmogestion-ingresos.xlsx\"",
+      "filename": "docs/evidencias/ingresos-verificado.xlsx",
+      "sha256": "f37c588343194af0ba2fe30d90d125f351e384fe7607f74c851aa617ac48f373",
+      "bytes": 7310,
+      "worksheets": [
+        "Reporte"
+      ],
+      "zipEntries": 10,
+      "rowsMatch": true,
+      "milliseconds": 39
+    }
+  ]
+}

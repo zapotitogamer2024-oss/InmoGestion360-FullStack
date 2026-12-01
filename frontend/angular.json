@@ -1,0 +1,13 @@
+{
+  "$schema": "./node_modules/@angular/cli/lib/config/schema.json", "version": 1,
+  "projects": { "inmogestion360": { "projectType": "application", "root": "", "sourceRoot": "src",
+    "architect": {
+      "build": { "builder": "@angular/build:application", "options": { "browser": "src/main.ts", "index": "src/index.html", "tsConfig": "tsconfig.app.json", "styles": ["src/styles.scss"], "assets": [{"glob": "**/*", "input": "public"}] }, "configurations": { "production": { "budgets": [{"type":"initial","maximumWarning":"2MB","maximumError":"4MB"}], "outputHashing": "all" }, "development": { "optimization": false, "sourceMap": true } }, "defaultConfiguration": "production" },
+      "serve": { "builder": "@angular/build:dev-server", "configurations": { "development": { "buildTarget": "inmogestion360:build:development" } }, "defaultConfiguration": "development" }
+    }
+  }
+},
+"cli": {
+  "analytics": "9ac4f47b-b87b-4147-9908-a0b46817db46"
+}
+}

@@ -1,0 +1,12 @@
+{
+  "executedAt": "2026-12-01T04:35:45.211Z",
+  "ok": true,
+  "note": "Ejecutado después de detener y volver a iniciar la API.",
+  "checks": [
+    "Inmueble persistido",
+    "Contrato finalizado conserva canon",
+    "Pagos persistidos suman500",
+    "Garantía conserva saldo300",
+    "Angular devuelve200 y documento principal"
+  ]
+}
